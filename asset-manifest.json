@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/training-manual/static/css/main.e6c13ad2.css",
+    "main.js": "/training-manual/static/js/main.15f888ce.js",
+    "static/js/453.cdb44dfe.chunk.js": "/training-manual/static/js/453.cdb44dfe.chunk.js",
+    "index.html": "/training-manual/index.html",
+    "main.e6c13ad2.css.map": "/training-manual/static/css/main.e6c13ad2.css.map",
+    "main.15f888ce.js.map": "/training-manual/static/js/main.15f888ce.js.map",
+    "453.cdb44dfe.chunk.js.map": "/training-manual/static/js/453.cdb44dfe.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.15f888ce.js"
+  ]
+}
